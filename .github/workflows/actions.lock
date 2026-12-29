@@ -9,9 +9,23 @@ workflows:
         - 'actions/checkout@v7.0.1'
     '.github/workflows/release.yml':
         - 'actions/checkout@v7.0.1'
+    '.github/workflows/secret-scanner.yml':
+        - 'metadatastician/standards@de59a42e2b9ab1ea69209663a09117c4f51dfb70'
 dependencies:
+    'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1':
+        ref: 'v7.0.1'
+        commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
+        owner_id: 44036562
+        repo_id: 197814629
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
+    'metadatastician/standards@de59a42e2b9ab1ea69209663a09117c4f51dfb70':
+        ref: 'de59a42e2b9ab1ea69209663a09117c4f51dfb70'
+        commit: 'sha1-de59a42e2b9ab1ea69209663a09117c4f51dfb70'
+        owner_id: 297579217
+        repo_id: 1116521501
+        uses:
+            - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
